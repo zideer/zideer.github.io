@@ -1,0 +1,11 @@
+{
+  "name": "zideer-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zideer（知鹿）official bilingual site — static generator",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs"
+  }
+}
