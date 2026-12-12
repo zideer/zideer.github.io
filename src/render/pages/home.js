@@ -2,10 +2,11 @@ import { site, ui, home as homeCopy, storiesPage } from '../../data/site.js';
 import { themes } from '../../data/themes.js';
 import { stories } from '../../data/stories.js';
 import { curiosityQuestions } from '../../data/curiosity.js';
+import { seriesCopy } from '../../data/series.js';
 import { renderPage, sectionHead } from '../layout.js';
-import { themeCard, storyFeature, storyMini, dailyCard, questionChip } from '../components.js';
+import { themeCard, storyFeature, storyMini, dailyCard, questionChip, seriesHub } from '../components.js';
 import { icon } from '../art.js';
-import { esc, langHome, explorePath, storiesPath, aboutPath, curiosityPath, alternatePath } from '../helpers.js';
+import { esc, langHome, explorePath, storiesPath, aboutPath, curiosityPath, joyePath, alternatePath } from '../helpers.js';
 
 const heroAlt = {
   zh: '三个孩子俯身走进一本巨大的书，书页变成有月球、火箭、望远镜和彩虹的奇妙世界',
@@ -23,6 +24,11 @@ export function renderHome(lang) {
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
+        <div class="hero-hello">
+          <img class="hero-hello-avatar" src="/assets/img/mascot-badge-200.webp" width="40" height="40" alt="" decoding="async">
+          <p class="hero-hello-text"><strong>${esc(c.helloTitle)}</strong><span>${esc(c.helloText)}</span></p>
+          <span class="hero-hello-spark" aria-hidden="true">${icon('sparkle')}</span>
+        </div>
         <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>${esc(c.eyebrow)}</p>
         <h1 class="hero-title display">${c.title}</h1>
         <p class="hero-sub">${esc(c.subtitle)}</p>
@@ -33,26 +39,23 @@ export function renderHome(lang) {
         <ul class="hero-notes">
           ${c.notes.map((n) => `<li>${icon('check')}${esc(n)}</li>`).join('')}
         </ul>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-art-frame">
-          <img class="hero-art" src="/assets/img/illustrations/hero-wonder.webp" width="924" height="1234" alt="${esc(heroAlt[lang])}" fetchpriority="high" decoding="async">
-          <span class="hero-art-shine" aria-hidden="true"></span>
-        </div>
-        <p class="hero-bubble">${esc(c.bubble)}</p>
         <a class="hero-question-card" href="${esc(curiosityPath(lang, featuredQuestion.slug))}">
           <span class="hqc-kicker">${esc(u.categoryCuriosity)}</span>
           <strong>${esc(featuredQuestion[lang].title)}</strong>
           <span class="hqc-more">${esc(u.readArticle)}${icon('arrow')}</span>
         </a>
       </div>
-    </div>
-    <div class="container">
-      <ul class="ticker">
-        ${c.ticker.map(([primary, secondary]) => `<li><span class="ticker-word">${esc(primary)}</span><span class="ticker-alt" lang="${lang === 'zh' ? 'en' : 'zh-CN'}">${esc(secondary)}</span></li>`).join('')}
-      </ul>
+      <div class="hero-visual">
+        <img class="hero-art" src="/assets/img/illustrations/hero-wonder.webp" width="924" height="1234" alt="${esc(heroAlt[lang])}" fetchpriority="high" decoding="async">
+      </div>
     </div>
   </section>
+
+  <div class="container hero-ticker">
+    <ul class="ticker">
+      ${c.ticker.map(([primary, secondary]) => `<li><span class="ticker-word">${esc(primary)}</span><span class="ticker-alt" lang="${lang === 'zh' ? 'en' : 'zh-CN'}">${esc(secondary)}</span></li>`).join('')}
+    </ul>
+  </div>
 
   <section class="section section-explore">
     <div class="container">
@@ -80,9 +83,22 @@ export function renderHome(lang) {
       <div class="stories-layout">
         ${storyFeature(stories[0], lang)}
         <div class="stories-side">
-          ${stories.slice(1, 3).map((s) => storyMini(s, lang)).join('')}
+          ${stories.slice(1, 5).map((s) => storyMini(s, lang)).join('')}
+          <p class="stories-side-note">${esc(storiesPage[lang].sideNote)}</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section section-tint section-series">
+    <div class="container">
+      ${sectionHead({
+        eyebrow: seriesCopy[lang].eyebrow,
+        title: seriesCopy[lang].title,
+        intro: seriesCopy[lang].intro,
+        action: `<a class="text-link" href="${esc(joyePath(lang))}">${esc(seriesCopy[lang].joyeCta)}${icon('arrow')}</a>`
+      })}
+      ${seriesHub(lang)}
     </div>
   </section>
 

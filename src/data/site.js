@@ -1,5 +1,5 @@
 export const site = {
-  origin: 'https://www.zideer.net',
+  origin: 'https://zideer.github.io',
   copyright: '© 2026 Zideer. All rights reserved.',
   ogImage: '/assets/img/og-cover.jpg'
 };
@@ -163,6 +163,8 @@ export const home = {
   zh: {
     metaTitle: '知鹿 Zideer｜让好奇心带路，让知识伴成长',
     metaDesc: '知鹿 Zideer 是面向 6–12 岁儿童的科普与故事品牌。用问题、图解、原创故事和每日好奇，把科学讲清楚；中英双语，无广告，不收集儿童个人信息。',
+    helloTitle: '嗨，小小探索家！',
+    helloText: '欢迎来到知鹿，一起把世界问个明白。',
     eyebrow: '儿童科普与故事品牌 · FOR CURIOUS KIDS',
     title: '让<span class="hl hl-orange">好奇心</span>带路，<br>让<span class="hl hl-blue">知识</span>伴成长。',
     subtitle: '在知鹿，和孩子一起探索科学的奥秘，阅读精彩的故事，发现世界的无限可能。',
@@ -205,6 +207,8 @@ export const home = {
   en: {
     metaTitle: 'Zideer | Let Curiosity Lead, Let Knowledge Grow',
     metaDesc: 'Zideer is a bilingual science and story brand for curious kids aged 6–12. Questions, diagrams, original stories and daily curiosity — no ads, no personal data from children.',
+    helloTitle: 'Hi, little explorer!',
+    helloText: 'Welcome to Zideer. Let\'s ask the world together.',
     eyebrow: 'A KNOWLEDGE & STORY BRAND FOR CURIOUS KIDS',
     title: 'Let <span class="hl hl-orange">Curiosity</span> Lead,<br>Let <span class="hl hl-blue">Knowledge</span> Grow.',
     subtitle: 'Explore the wonders of science, discover inspiring stories, and grow through the joy of learning — together with Zideer.',
@@ -316,6 +320,7 @@ export const storiesPage = {
     featured: '推荐故事',
     all: '全部故事',
     allIntro: '五个完全不同的世界，同一种好奇心。',
+    sideNote: '所有故事均为知鹿原创，科学事实经过核对。',
     writingTitle: '我们怎样写故事',
     writingText: '先找到孩子会好奇的现象，再让角色带着问题出发。科学不是贴在故事上的标签，而是推动情节的一部分。故事结束后，我们会把其中的知识单独讲清楚，也留下几个可以和孩子一起讨论的问题。',
     values: ['原创故事', '中英双语', '科学注脚', '亲子共读'],
@@ -333,6 +338,7 @@ export const storiesPage = {
     featured: 'Featured story',
     all: 'All stories',
     allIntro: 'Five different worlds, the same curiosity.',
+    sideNote: 'All stories are original Zideer work, with the science checked.',
     writingTitle: 'How we write',
     writingText: 'We start with something a child might wonder about, then let a character carry the question. Science isn’t a label stuck onto the story; it helps move the plot. Afterwards, we explain the ideas on their own and leave a few questions for families to talk about.',
     values: ['Original', 'Bilingual', 'Science notes', 'Family reading'],

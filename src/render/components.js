@@ -3,9 +3,10 @@ import { themeById } from '../data/themes.js';
 import { scienceArticles } from '../data/science.js';
 import { stories } from '../data/stories.js';
 import { curiosityQuestions } from '../data/curiosity.js';
+import { joyePage, palmTales, seriesCopy } from '../data/series.js';
 import { themeArt, storyCover, icon } from './art.js';
 import { diagram, diagramTitle } from './diagrams.js';
-import { esc, sciencePath, storyPath, curiosityPath } from './helpers.js';
+import { esc, sciencePath, storyPath, curiosityPath, joyePath, externalAttrs } from './helpers.js';
 
 export function themeCard(theme, lang) {
   const u = ui[lang];
@@ -120,6 +121,39 @@ export function dailyCard(q, lang, { hidden = false } = {}) {
 
 export function questionChip(q, lang) {
   return `<a class="question-chip" href="${esc(curiosityPath(lang, q.slug))}">${esc(q[lang].title)}${icon('arrow', 'chip-icon')}</a>`;
+}
+
+export function seriesHub(lang) {
+  const c = seriesCopy[lang];
+  const j = joyePage[lang];
+  return `<div class="series-hub">
+    <article class="series-hub-card">
+      <a class="series-hub-link" href="${esc(joyePath(lang))}">
+        <div class="series-hub-media">
+          <img src="/assets/img/series/joye-g1s1.webp" width="1200" height="669" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="series-hub-body">
+          <p class="card-kicker"><span class="kicker-dot" aria-hidden="true"></span>${esc(c.joyeMeta)}</p>
+          <h3>${esc(j.title)}</h3>
+          <p>${esc(j.lead)}</p>
+          <span class="text-link">${esc(c.joyeCta)} ${icon('arrow')}</span>
+        </div>
+      </a>
+    </article>
+    <article class="series-hub-card">
+      <a class="series-hub-link" href="${esc(palmTales.href)}" ${externalAttrs()}>
+        <div class="series-hub-media">
+          <img src="${esc(palmTales.cover)}" width="1200" height="745" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="series-hub-body">
+          <p class="card-kicker"><span class="kicker-dot" aria-hidden="true"></span>${esc(c.palmMeta)}</p>
+          <h3>${esc(palmTales.title[lang])}</h3>
+          <p>${esc(palmTales.lead[lang])}</p>
+          <span class="text-link">${esc(c.palmCta)} ${icon('arrow')}</span>
+        </div>
+      </a>
+    </article>
+  </div>`;
 }
 
 export function metaRow(readMin, lang, extra = '') {

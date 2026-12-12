@@ -1,7 +1,8 @@
 import { site, ui, storiesPage } from '../../data/site.js';
 import { stories } from '../../data/stories.js';
+import { seriesCopy } from '../../data/series.js';
 import { renderPage, breadcrumbs, sectionHead } from '../layout.js';
-import { storyTile } from '../components.js';
+import { storyTile, seriesHub } from '../components.js';
 import { storyCover, icon } from '../art.js';
 import { esc, langHome, storiesPath, storyPath, explorePath } from '../helpers.js';
 
@@ -36,6 +37,17 @@ export function renderStories(lang) {
       <div class="story-grid">
         ${stories.map((s, i) => storyTile(s, lang, { featured: i === 0 })).join('')}
       </div>
+    </div>
+  </section>
+
+  <section class="section section-series">
+    <div class="container">
+      ${sectionHead({
+        eyebrow: seriesCopy[lang].eyebrow,
+        title: seriesCopy[lang].title,
+        intro: seriesCopy[lang].intro
+      })}
+      ${seriesHub(lang)}
     </div>
   </section>
 

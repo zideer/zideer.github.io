@@ -24,6 +24,7 @@ export function curiosityPath(lang, slug) {
 }
 export const explorePath = (lang) => pathFor(lang, '/explore.html');
 export const storiesPath = (lang) => pathFor(lang, '/stories.html');
+export const joyePath = (lang) => pathFor(lang, '/joye.html');
 export const aboutPath = (lang) => pathFor(lang, '/about.html');
 export const privacyPath = (lang) => pathFor(lang, '/privacy.html');
 

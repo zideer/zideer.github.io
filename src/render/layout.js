@@ -14,13 +14,23 @@ function badgePicture(size = 44, cls = 'brand-badge-img') {
   </picture>`;
 }
 
+function brandLogo() {
+  return `<picture class="brand-logo">
+    <source srcset="/assets/brand/zideer-logo-header.webp" type="image/webp">
+    <img src="/assets/brand/zideer-logo-header.png" width="206" height="100" alt="" decoding="async">
+  </picture>`;
+}
+
 function langSwitch(lang, path) {
   const u = ui[lang];
   const other = lang === 'zh' ? 'en' : 'zh';
   const otherPath = alternatePath(lang, path);
   const otherName = ui[other].localeLabel;
   return `<div class="lang-switch">
-    <a class="lang-switch-link" href="${esc(otherPath)}" hreflang="${lang === 'zh' ? 'en' : 'zh-CN'}" lang="${other === 'zh' ? 'zh-CN' : 'en'}" data-lang-link="${other}" aria-label="${esc(u.langSwitch)}: ${esc(otherName)}" title="${esc(u.otherLabel)}">${icon('globe')}</a>
+    <a class="lang-switch-link" href="${esc(otherPath)}" hreflang="${lang === 'zh' ? 'en' : 'zh-CN'}" lang="${other === 'zh' ? 'zh-CN' : 'en'}" data-lang-link="${other}" aria-label="${esc(u.langSwitch)}: ${esc(otherName)}" title="${esc(u.otherLabel)}">
+      <span class="lang-glyph lang-glyph-zh" aria-hidden="true">中</span>
+      <span class="lang-glyph lang-glyph-en" aria-hidden="true">EN</span>
+    </a>
   </div>`;
 }
 
@@ -40,11 +50,7 @@ function header(lang, pageKey, path) {
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="${esc(langHome(lang))}" aria-label="${esc(u.brandHome)}">
-        <span class="brand-badge">${badgePicture(44)}</span>
-        <span class="brand-word">
-          <strong>${lang === 'zh' ? '知鹿' : 'Zideer'}</strong>
-          <span>${lang === 'zh' ? 'ZIDEER' : '知鹿'}</span>
-        </span>
+        ${brandLogo()}
       </a>
       <nav class="desktop-nav" aria-label="${esc(u.navAria)}">
         ${links.map(navLink).join('')}
