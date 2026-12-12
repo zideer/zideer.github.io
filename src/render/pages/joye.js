@@ -1,5 +1,5 @@
 import { site, ui } from '../../data/site.js';
-import { joyeVolumes, joyePublished, joyePage, palmTales } from '../../data/series.js';
+import { joyeVolumes, joyePublished, joyePage, palmTales, dadLetter } from '../../data/series.js';
 import { renderPage, breadcrumbs, sectionHead } from '../layout.js';
 import { icon } from '../art.js';
 import { esc, langHome, joyePath, storiesPath, externalAttrs } from '../helpers.js';
@@ -102,6 +102,28 @@ export function renderJoye(lang) {
           <div class="hero-actions">
             <a class="btn btn-primary" href="${esc(palmTales.href)}" ${externalAttrs()}>${esc(c.palmCta)}${icon('arrow')}</a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dad" id="dad">
+    <div class="container">
+      <div class="dad-letter">
+        <figure class="dad-portrait">
+          <img src="${esc(dadLetter[lang].art)}" width="900" height="1200" alt="${esc(dadLetter[lang].alt)}" loading="lazy" decoding="async">
+          <figcaption>${esc(dadLetter[lang].caption)}</figcaption>
+        </figure>
+        <div class="dad-copy">
+          <p class="eyebrow">${esc(dadLetter[lang].eyebrow)}</p>
+          <h2 class="dad-title">${esc(dadLetter[lang].title)}</h2>
+          <blockquote class="dad-quote">
+            ${dadLetter[lang].paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
+          </blockquote>
+          <p class="dad-sign">
+            <span>${esc(dadLetter[lang].sign)}</span>
+            <span class="dad-sign-en">${esc(dadLetter[lang].signEn)}</span>
+          </p>
         </div>
       </div>
     </div>

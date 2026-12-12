@@ -129,6 +129,113 @@ export const palmTales = {
   }
 };
 
+export const wonders = [
+  {
+    slug: 'spacewonder',
+    accent: 'space',
+    art: '/assets/img/illustrations/theme-space.webp',
+    pos: 'center 45%',
+    word: 'SpaceWonder',
+    title: { zh: '奇妙宇宙探索馆', en: 'SpaceWonder' },
+    blurb: {
+      zh: '12 个宇宙专题、123 篇文章和 8 个可以动手的模拟器，把太阳系、黑洞和火箭讲成孩子听得懂的故事。',
+      en: '12 space topics, 123 articles and 8 hands-on simulators for the solar system, black holes and rockets.'
+    },
+    meta: { zh: '123 篇文章 · 8 个模拟器', en: '123 articles · 8 simulators' }
+  },
+  {
+    slug: 'sciencewonder',
+    accent: 'science',
+    art: '/assets/img/illustrations/theme-science.webp',
+    pos: 'center 42%',
+    word: 'ScienceWonder',
+    title: { zh: '奇妙科学探索馆', en: 'ScienceWonder' },
+    blurb: {
+      zh: '68 个在家就能做的安全小实验、8 个专题频道和 6 个互动模拟器。每一个为什么，都是一次探索。',
+      en: '68 safe at-home experiments, 8 topic channels and 6 interactive simulators. Every why is an invitation.'
+    },
+    meta: { zh: '68 个实验 · 6 个模拟器', en: '68 experiments · 6 simulators' }
+  },
+  {
+    slug: 'body-wonder',
+    accent: 'body',
+    art: '/assets/img/illustrations/theme-nature.webp',
+    pos: 'center 32%',
+    word: 'BodyWonder',
+    title: { zh: '奇妙人体探险家', en: 'BodyWonder' },
+    blurb: {
+      zh: '150 篇人体知识、108 道互动问答和 20 个家庭实验，从心脏、骨骼一路讲到睡眠和情绪。',
+      en: '150 body articles, 108 quizzes and 20 family experiments, from the heart and bones to sleep and feelings.'
+    },
+    meta: { zh: '150 篇文章 · 108 道问答', en: '150 articles · 108 quizzes' }
+  },
+  {
+    slug: 'moneywonder',
+    accent: 'money',
+    art: '/assets/img/illustrations/theme-history.webp',
+    pos: '32% 48%',
+    word: 'MoneyWonder',
+    title: { zh: '少年财商启蒙馆', en: 'MoneyWonder' },
+    blurb: {
+      zh: '41 篇文章、8 个财商专题和 5 个互动工具，讲清钱从哪里来、怎样花、怎样存、怎样做选择。',
+      en: '41 articles, 8 money topics and 5 interactive tools: where money comes from, how to spend and save.'
+    },
+    meta: { zh: '41 篇文章 · 5 个工具', en: '41 articles · 5 tools' }
+  },
+  {
+    slug: 'mechawonder',
+    accent: 'mecha',
+    art: '/assets/img/illustrations/theme-inventions.webp',
+    pos: 'center 45%',
+    word: 'MechaWonder',
+    title: { zh: '机械奇妙屋', en: 'MechaWonder' },
+    blurb: {
+      zh: '34 篇机械深读、12 件机械图鉴和 5 个模拟器，把齿轮、杠杆、滑轮和机器人一次讲明白。',
+      en: '34 deep reads, 12 machine field guides and 5 simulators for gears, levers, pulleys and robots.'
+    },
+    meta: { zh: '34 篇深读 · 5 个模拟器', en: '34 deep reads · 5 simulators' }
+  },
+  {
+    slug: 'mathwonder',
+    accent: 'math',
+    art: '/assets/img/illustrations/theme-math.webp',
+    pos: 'center 45%',
+    word: 'MathWonder',
+    title: { zh: '数学奇想岛', en: 'MathWonder' },
+    blurb: {
+      zh: '45 篇原创文章、6 大数学专题、5 个小游戏和 4 个可视化实验。不刷题，只想数学的魔法。',
+      en: '45 original articles, 6 topics, 5 games and 4 visual labs. No drills — just the magic of math.'
+    },
+    meta: { zh: '45 篇文章 · 5 个小游戏', en: '45 articles · 5 games' }
+  },
+  {
+    slug: 'wonderpedia',
+    accent: 'pedia',
+    art: '/assets/img/illustrations/theme-thinking.webp',
+    pos: 'center 40%',
+    word: 'Wonderpedia',
+    title: { zh: '奇妙知识百科', en: 'Wonderpedia' },
+    blurb: {
+      zh: '36 篇有正文深度的百科、8 大知识分类和 40 道趣味问答，陪孩子建立自己的世界图景。',
+      en: '36 in-depth encyclopedia entries, 8 categories and 40 quizzes to help children map the world.'
+    },
+    meta: { zh: '36 篇百科 · 8 大分类', en: '36 entries · 8 categories' }
+  }
+];
+
+export const wonderCopy = {
+  zh: {
+    eyebrow: '奇幻探索馆 · WONDER SERIES',
+    title: '七座可以走进去的小小博物馆',
+    intro: '知识不只停在文章里。我们把宇宙、实验、身体、金钱、机械、数学和百科，各做成一个可以慢慢逛的独立小站。'
+  },
+  en: {
+    eyebrow: 'THE WONDER SERIES',
+    title: 'Seven little museums you can walk into',
+    intro: 'Knowledge does not stop at an article. We turned space, experiments, the body, money, machines, maths and the encyclopedia into seven independent places to explore.'
+  }
+};
+
 export const seriesCopy = {
   zh: {
     eyebrow: '更多故事 · MORE STORIES',
@@ -147,6 +254,39 @@ export const seriesCopy = {
     palmMeta: '120 original tales',
     joyeCta: 'Enter the diary',
     palmCta: 'Visit Palm Tales'
+  }
+};
+
+export const dadLetter = {
+  zh: {
+    eyebrow: '写给佳宜 · A NOTE FROM DAD',
+    title: '爸爸的话',
+    art: '/assets/img/series/joye-dad.webp',
+    alt: '佳宜爸爸的画像：穿浅蓝色卫衣、手里拿着一本笔记本的年轻父亲',
+    caption: '佳宜爸爸',
+    paragraphs: [
+      '写这套日记的时候，我常常想起她第一天上幼儿园的样子：书包比人还大，站在门口回头看了我一眼，才肯往里走。',
+      '后来她学会了自己系鞋带、自己交朋友，也学会了在难过的时候说“我想抱一下”。我才明白，长大不是孩子一个人的事——我们也在跟着她，重新学一遍怎么做大人。',
+      '这些故事里，有很多普通的早晨、普通的晚饭、普通的晚安。可正是这些普通，拼成了一个孩子全部的童年。',
+      '如果有一天她长大了，翻开这些字，我希望她能看见：爸爸一直在，笨拙地、认真地、很爱很爱她。'
+    ],
+    sign: '佳宜爸爸',
+    signEn: "Joye's dad"
+  },
+  en: {
+    eyebrow: 'A NOTE FROM DAD',
+    title: 'From Dad',
+    art: '/assets/img/series/joye-dad.webp',
+    alt: 'Portrait of Joye’s dad, a young father in a light blue hoodie holding a notebook',
+    caption: "Joye's dad",
+    paragraphs: [
+      'While writing this diary, I kept thinking of her first day at kindergarten: a backpack almost as big as she was, and one look back at me before she would step inside.',
+      'Later she learned to tie her own shoes, to make her own friends, and to say “I need a hug” when she was sad. Only then did I understand that growing up is not a child’s job alone — we learn how to be grown-ups all over again, alongside her.',
+      'These stories hold so many ordinary mornings, ordinary dinners, ordinary goodnights. But it is exactly those ordinary days that make up the whole of a childhood.',
+      'One day, when she is grown and opens these pages, I hope she will see this: Dad was always there — clumsily, earnestly, and with so much love.'
+    ],
+    sign: "Joye's dad",
+    signEn: '佳宜爸爸'
   }
 };
 

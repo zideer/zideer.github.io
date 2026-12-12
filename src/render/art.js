@@ -15,6 +15,18 @@ export function icon(name, cls = '') {
       return `${open}<path d="M4 5.5c2.8-.8 5.3-.2 8 1.4v13c-2.7-1.6-5.2-2.2-8-1.4v-13ZM20 5.5c-2.8-.8-5.3-.2-8 1.4v13c2.7-1.6 5.2-2.2 8-1.4v-13Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`;
     case 'globe':
       return `${open}<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
+    case 'planet':
+      return `${open}<circle cx="12" cy="12" r="5.4" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="10" ry="3.5" transform="rotate(-18 12 12)" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+    case 'flask':
+      return `${open}<path d="M9 3h6M10 3v6l-5.1 8.3A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.7-3.7L14 9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.4 15.5h9.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+    case 'heart':
+      return `${open}<path d="M12 20.2S4.5 15.6 4.5 10.3a4.2 4.2 0 0 1 7.5-2.5 4.2 4.2 0 0 1 7.5 2.5c0 5.3-7.5 9.9-7.5 9.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+    case 'coin':
+      return `${open}<circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.6 8.6 3.4 5 3.4-5M12 13.6V17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    case 'gear':
+      return `${open}<circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="1.6 4.4"/></svg>`;
+    case 'compass':
+      return `${open}<path d="M8 3.5 11 19M16 3.5 13 19M8 3.5h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="3.5" r="1.6" fill="currentColor"/></svg>`;
     case 'external':
       return `${open}<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
     case 'chevronDown':

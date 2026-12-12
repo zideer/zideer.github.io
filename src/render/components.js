@@ -3,7 +3,7 @@ import { themeById } from '../data/themes.js';
 import { scienceArticles } from '../data/science.js';
 import { stories } from '../data/stories.js';
 import { curiosityQuestions } from '../data/curiosity.js';
-import { joyePage, palmTales, seriesCopy } from '../data/series.js';
+import { joyePage, palmTales, seriesCopy, wonders } from '../data/series.js';
 import { themeArt, storyCover, icon } from './art.js';
 import { diagram, diagramTitle } from './diagrams.js';
 import { esc, sciencePath, storyPath, curiosityPath, joyePath, externalAttrs } from './helpers.js';
@@ -153,6 +153,46 @@ export function seriesHub(lang) {
         </div>
       </a>
     </article>
+  </div>`;
+}
+
+const wonderIcons = {
+  space: 'planet',
+  science: 'flask',
+  body: 'heart',
+  money: 'coin',
+  mecha: 'gear',
+  math: 'compass',
+  pedia: 'book'
+};
+
+export function wonderGrid(lang) {
+  return `<div class="wonder-grid">
+    ${wonders.map((w, i) => {
+      const num = String(i + 1).padStart(2, '0');
+      const tag = w.word.replace(/wonder/i, '').toUpperCase();
+      const wide = i === 0 ? ' is-wide' : '';
+      return `<article class="wonder-card accent-${w.accent}${wide}">
+      <a class="wonder-link" href="${esc(`/${w.slug}/`)}" ${externalAttrs()}>
+        <div class="wonder-cover">
+          <img src="${esc(w.art)}" alt="" loading="lazy" decoding="async" style="object-position:${esc(w.pos)}">
+          <span class="wonder-shade" aria-hidden="true"></span>
+          <span class="wonder-num" aria-hidden="true">${num}</span>
+          <span class="wonder-badge" aria-hidden="true">${icon(wonderIcons[w.accent])}</span>
+          <span class="wonder-tag">${esc(tag)}</span>
+        </div>
+        <div class="wonder-body">
+          <h3>${esc(w.title[lang])}</h3>
+          <p class="wonder-meta">${esc(w.meta[lang])}</p>
+          <p class="wonder-blurb">${esc(w.blurb[lang])}</p>
+          <div class="wonder-foot">
+            <span class="wonder-address">${esc('zideer.net/' + w.slug)}</span>
+            <span class="wonder-go" aria-hidden="true">${icon('arrow')}</span>
+          </div>
+        </div>
+      </a>
+    </article>`;
+    }).join('')}
   </div>`;
 }
 

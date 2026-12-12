@@ -2,9 +2,9 @@ import { site, ui, home as homeCopy, storiesPage } from '../../data/site.js';
 import { themes } from '../../data/themes.js';
 import { stories } from '../../data/stories.js';
 import { curiosityQuestions } from '../../data/curiosity.js';
-import { seriesCopy } from '../../data/series.js';
+import { seriesCopy, wonderCopy } from '../../data/series.js';
 import { renderPage, sectionHead } from '../layout.js';
-import { themeCard, storyFeature, storyMini, dailyCard, questionChip, seriesHub } from '../components.js';
+import { themeCard, storyFeature, storyMini, dailyCard, questionChip, seriesHub, wonderGrid } from '../components.js';
 import { icon } from '../art.js';
 import { esc, langHome, explorePath, storiesPath, aboutPath, curiosityPath, joyePath, alternatePath } from '../helpers.js';
 
@@ -69,6 +69,17 @@ export function renderHome(lang) {
         ${themes.map((t) => themeCard(t, lang)).join('')}
       </div>
       <p class="section-note">${esc(u.comingSoonNote)} · ${esc(u.ageNote)}</p>
+    </div>
+  </section>
+
+  <section class="section section-tint section-wonders" id="wonders">
+    <div class="container">
+      ${sectionHead({
+        eyebrow: wonderCopy[lang].eyebrow,
+        title: wonderCopy[lang].title,
+        intro: wonderCopy[lang].intro
+      })}
+      ${wonderGrid(lang)}
     </div>
   </section>
 
