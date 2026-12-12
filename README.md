@@ -30,7 +30,7 @@
 - **内容**：7 个主题入口（5 个已上线、2 个标注“即将探索”）、5 篇完整科普文章、5 个原创故事、6 个“今日好奇”问题，以及“于佳宜的成长日记”与“掌心童话”两个长期连载系列（系列介绍页 `/joye.html`，18 册地址已全部预留）。
 - **交互**：每日好奇轮换、带解析的理解小测、阅读进度、移动端菜单、原生 `<details>` 折叠内容；滚动显现与视差、鼠标点击粒子，精细指针设备上使用魔法棒光标（均遵循 `prefers-reduced-motion`）。
 - **可访问性**：键盘操作、清晰焦点、`prefers-reduced-motion`、移动端正文不小于 16px、触控目标不小于 44×44px。
-- **部署**：零运行时依赖，由 GitHub Actions 构建并发布到 GitHub Pages，最终访问地址为 `https://zideer.github.io/`（见第 5–9 节）。
+- **部署**：零运行时依赖，由自动化工作流构建并发布到静态站点托管，最终访问地址为 `https://zideer.github.io/`（见第 5–9 节）。
 
 ## 2. 技术栈
 
@@ -48,7 +48,7 @@
 
 ```text
 .
-├─ .github/workflows/pages.yml # GitHub Pages 自动构建与部署
+├─ .github/workflows/pages.yml # 静态站点托管自动构建与部署
 ├─ build.mjs                 # 构建入口：生成全部 HTML、sitemap、robots
 ├─ serve.mjs                 # 本地预览服务器（含 404 回退）
 ├─ package.json              # 仅含 build / serve 脚本
@@ -104,7 +104,7 @@ node build.mjs
 node serve.mjs
 ```
 
-修改 `src/` 或 `assets/` 后，重新执行 `npm run build`，再刷新浏览器。`serve.mjs` 设置了 `Cache-Control: no-store`，便于本地调试。它只用于本地预览，GitHub Pages 不需要它。
+修改 `src/` 或 `assets/` 后，重新执行 `npm run build`，再刷新浏览器。`serve.mjs` 设置了 `Cache-Control: no-store`，便于本地调试。它只用于本地预览，静态站点托管不需要它。
 
 构建成功后会输出：
 
@@ -114,33 +114,33 @@ Sitemap URLs: 44
 Canonical origin: https://zideer.github.io
 ```
 
-## 5. GitHub 仓库配置
+## 5. 仓库配置
 
-1. 在 GitHub 创建仓库，仓库名必须是 **`zideer.github.io`**（GitHub 用户站点的固定命名）。只有这个命名才会把站点发布到 `https://zideer.github.io/` 根路径。
+1. 新建仓库，仓库名必须是 **`zideer.github.io`**（用户站点的固定命名）。只有这个命名才会把站点发布到 `https://zideer.github.io/` 根路径。
 2. 将本项目推送到默认分支 **`main`**：
 
    ```bash
-   git remote add origin https://github.com/zideer/zideer.github.io.git
+   git remote add origin <仓库地址>
    git add .
    git commit -m "Build Zideer website"
    git push -u origin main
    ```
 
 3. 仓库根目录保留构建产物 `index.html`、`en/`、`assets/`、`.nojekyll` 等，它们由 `npm run build` 生成。
-4. **不要添加 `CNAME` 文件**。用户站点的默认域名就是 `zideer.github.io`；一旦出现 CNAME，GitHub Pages 会把访问地址改写成该自定义域名。
+4. **不要添加 `CNAME` 文件**。用户站点的默认域名就是 `zideer.github.io`；一旦出现 CNAME，静态站点托管会把访问地址改写成该自定义域名。
 5. 站点 canonical、`sitemap.xml`、`robots.txt` 中的域名统一来自 `src/data/site.js` 的 `origin`，当前为 `https://zideer.github.io`。如果以后更换用户名或仓库名，请先改这里再重新构建。
-6. GitHub Pages 对公开仓库免费；私有仓库需要符合 GitHub 当前套餐的 Pages 权限。
+6. 静态站点托管对公开仓库免费；私有仓库需要符合当前套餐的 Pages 权限。
 
-## 6. GitHub Pages 开启方法
+## 6. 静态站点托管开启方法
 
-在 GitHub 仓库页面操作：
+在仓库页面操作：
 
 1. 打开 **Settings → Pages**。
-2. 在 **Build and deployment** 中把 **Source** 设为 **GitHub Actions**（不要选 Deploy from a branch）。
+2. 在 **Build and deployment** 中把 **Source** 设为 **自动化工作流**（不要选 Deploy from a branch）。
 3. 保存后不需要再选分支；部署由仓库内的 `.github/workflows/pages.yml` 完成。
-4. 打开 **Actions** 标签页，找到 **Deploy to GitHub Pages** 工作流，等待 `build` 和 `deploy` 两个 job 变成绿色。
+4. 打开 **Actions** 标签页，找到 **站点部署工作流**，等待 `build` 和 `deploy` 两个 job 变成绿色。
 5. 首次部署成功后，访问 `https://zideer.github.io/` 检查站点。
-6. 本项目使用绝对根路径（`/assets/...`），并带有根目录 `404.html`，因此 GitHub Pages 的 404 回退和深层链接可以直接工作。
+6. 本项目使用绝对根路径（`/assets/...`），并带有根目录 `404.html`，因此静态站点托管的 404 回退和深层链接可以直接工作。
 
 ## 7. 自动部署工作流
 
@@ -157,7 +157,7 @@ Canonical origin: https://zideer.github.io
 ## 8. 部署后验证
 
 ```bash
-# 首页应返回 200，并带有 GitHub Pages 的响应头
+# 首页应返回 200，并带有静态站点托管的响应头
 curl -I https://zideer.github.io/
 
 # SEO 文件应指向 zideer.github.io
@@ -167,13 +167,13 @@ curl -s https://zideer.github.io/ | grep canonical
 
 预期 `robots.txt` 中的 `Sitemap` 为 `https://zideer.github.io/sitemap.xml`，首页 canonical 为 `https://zideer.github.io/`。再抽查 `/en/`、任一文章页（如 `/science/why-is-the-sky-blue.html`）和一个不存在的地址（应显示自定义 404 页面）。
 
-`zideer.github.io` 的 HTTPS 证书由 GitHub 自动签发，通常无需手动操作；如需强制跳转，可在 **Settings → Pages** 勾选 **Enforce HTTPS**。
+`zideer.github.io` 的 HTTPS 证书由托管平台自动签发，通常无需手动操作；如需强制跳转，可在 **Settings → Pages** 勾选 **Enforce HTTPS**。
 
 ## 9. 部署常见问题
 
-- **Actions 报错 “Get Pages site failed” 或 “Pages is not enabled”**：说明 Pages 的 Source 还不是 **GitHub Actions**。到 **Settings → Pages** 改选后重新运行工作流。
+- **Actions 报错 “Get Pages site failed” 或 “Pages is not enabled”**：说明 Pages 的 Source 还不是 **自动化工作流**。到 **Settings → Pages** 改选后重新运行工作流。
 - **访问 `zideer.github.io` 被跳到 `www.zideer.net`**：仓库里存在 `CNAME` 文件，或 Pages 设置里仍保留着 Custom domain。删除 `CNAME` 并清空 Custom domain，再重新部署。
-- **站点 404**：确认推送的是 `main` 分支、工作流已成功完成，并且 Pages Source 为 GitHub Actions。
+- **站点 404**：确认推送的是 `main` 分支、工作流已成功完成，并且 Pages Source 为自动化工作流。
 - **更新内容**：修改 `src/` 后执行 `npm run build`，提交生成文件并 push。CI 会在部署时再构建一次，本地生成物与线上保持一致。
 - **以后想换自定义域名**：在仓库添加内容为域名的 `CNAME`、配置 DNS，并在 Pages 中填写 Custom domain；届时最终访问地址将不再以 `zideer.github.io` 为准，`src/data/site.js` 的 `origin` 也要同步修改。
 
@@ -273,7 +273,7 @@ curl -s https://zideer.github.io/ | grep canonical
 - [ ] 涉及实验的内容有安全提示或成人陪同说明；
 - [ ] 手机宽度 390px、320px 下无横向滚动，正文不小于 16px；
 - [ ] 键盘可以完成导航、语言切换、小测和折叠内容操作；
-- [ ] 仓库根目录没有 `CNAME` 文件，Pages 的 Source 仍为 GitHub Actions；
+- [ ] 仓库根目录没有 `CNAME` 文件，Pages 的 Source 仍为自动化工作流；
 - [ ] 部署后检查 `/`、`/en/`、任一文章页和 404 页面。
 
 ## 常见问题
@@ -285,10 +285,10 @@ curl -s https://zideer.github.io/ | grep canonical
 生成的 HTML 是构建产物。请修改 `src/` 或 `assets/` 后重新执行 `npm run build`。
 
 **部署后访问的地址不是 zideer.github.io？**
-检查仓库里是否误加了 `CNAME`，以及 **Settings → Pages** 的 Custom domain 是否为空。两者任一存在都会让 GitHub Pages 改用自定义域名。
+检查仓库里是否误加了 `CNAME`，以及 **Settings → Pages** 的 Custom domain 是否为空。两者任一存在都会让静态站点托管改用自定义域名。
 
 **Pages 工作流报 “Pages is not enabled”？**
-到 **Settings → Pages → Build and deployment** 把 Source 改为 **GitHub Actions**，然后重新运行 `Deploy to GitHub Pages` 工作流。
+到 **Settings → Pages → Build and deployment** 把 Source 改为 **自动化工作流**，然后重新运行 `站点部署工作流` 工作流。
 
 **如何反馈内容问题？**
-页脚和关于页提供 GitHub Issues 入口：`https://github.com/zideer/zideer.github.io/issues`。如果实际仓库地址不同，请先修改 `src/data/site.js` 中的 `repoIssues`。
+内容问题可通过项目仓库的反馈渠道提交。如果实际反馈地址不同，请先更新站点配置后再发布。
