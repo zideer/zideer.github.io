@@ -59,7 +59,8 @@ export const joyeVolumes = [
     summary: {
       zh: '米老师把一小包向日葵种子放进手心，妈妈带我坐慢火车去外婆家：井水、西瓜、萤火虫，还有一场把天空洗亮的雷雨。',
       en: 'A packet of sunflower seeds, a slow train to grandma’s, well-chilled watermelon, fireflies and a thunderstorm that washes the sky clean.'
-    }
+    },
+    cover: '/assets/img/series/joye-k1sv.webp'
   }),
   volume({
     code: 'K1-WV', slug: 'joye-k1wv', stage: 'kindergarten', gradeZh: '小班', gradeEn: 'Kindergarten 1', kind: 'winter',
@@ -68,7 +69,8 @@ export const joyeVolumes = [
     summary: {
       zh: '三岁半的寒假：除夕的饺子、初一的红包、第一场雪、热闹的庙会，还有元宵夜那盏摇摇晃晃的兔子灯。',
       en: 'A first winter break: New Year dumplings, red envelopes, the first snow, a temple fair and a swaying bunny lantern on Lantern Night.'
-    }
+    },
+    cover: '/assets/img/series/joye-k1wv.webp'
   }),
   volume({
     code: 'K2-S1', slug: 'joye-k2s1', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', semester: 1,
@@ -87,7 +89,8 @@ export const joyeVolumes = [
     summary: {
       zh: '小狗豆豆来了，蛋宝宝要照顾；春分立鸡蛋、谷雨种豆子；运动会上爸爸跑最后一棒——四岁半，先掉一颗牙。',
       en: 'A puppy named Doudou, egg babies to care for, eggs balanced at the spring equinox — Dad runs the last relay leg, and a first tooth comes out.'
-    }
+    },
+    cover: '/assets/img/series/joye-k2s2.webp'
   }),
   volume({
     code: 'K2-SV', slug: 'joye-k2sv', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', kind: 'summer',
@@ -96,7 +99,8 @@ export const joyeVolumes = [
     summary: {
       zh: '蝉一叫，暑假就来了。米老师的小本子只记三样：看见的、听见的、想问的；外婆家的井边，冰着一个西瓜。',
       en: 'Summer arrives with the cicadas. Three things go in the little notebook: what I saw, what I heard, what I wonder — and a watermelon cools by the well.'
-    }
+    },
+    cover: '/assets/img/series/joye-k2sv.webp'
   }),
   volume({
     code: 'K2-WV', slug: 'joye-k2wv', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', kind: 'winter',
@@ -105,7 +109,8 @@ export const joyeVolumes = [
     summary: {
       zh: '四岁半的寒假：妈妈柜台前的年、结着薄冰的湖、爷爷写的福字、灯会里的小鱼灯和一碗烫嘴的汤圆。',
       en: 'New Year at Mom’s shop counter, a thinly frozen lake, Grandpa’s fu character, a little fish lantern and a bowl of tangyuan too hot to rush.'
-    }
+    },
+    cover: '/assets/img/series/joye-k2wv.webp'
   }),
   volume({
     code: 'K3-S1', slug: 'joye-k3s1', stage: 'kindergarten', gradeZh: '大班', gradeEn: 'Kindergarten 3', semester: 1,
@@ -114,7 +119,8 @@ export const joyeVolumes = [
     summary: {
       zh: '教室搬上三楼：第一次当升旗手、第一次演一棵树、第一次握话筒，也掉了人生第一颗牙。',
       en: 'The classroom moves up a floor: a first turn raising the flag, a first time playing a tree, a first microphone — and a first lost tooth.'
-    }
+    },
+    cover: '/assets/img/series/joye-k3s1.webp'
   }),
   volume({
     code: 'K3-S2', slug: 'joye-k3s2', stage: 'kindergarten', gradeZh: '大班', gradeEn: 'Kindergarten 3', semester: 2,
@@ -123,7 +129,8 @@ export const joyeVolumes = [
     summary: {
       zh: '两只小兔子来了，叫珍珠和奶茶；门口的倒计时一天划一格，参观小学、学写名字、跑完幼儿园的最后一棒。',
       en: 'Two rabbits arrive, named Pearl and Milktea; a countdown loses one box a day, with a primary-school visit, name writing and one last relay.'
-    }
+    },
+    cover: '/assets/img/series/joye-k3s2.webp'
   }),
   volume({
     code: 'K3-SV', slug: 'joye-k3sv', stage: 'kindergarten', gradeZh: '大班', gradeEn: 'Kindergarten 3', kind: 'summer',
@@ -132,7 +139,8 @@ export const joyeVolumes = [
     summary: {
       zh: '六岁的生日蜡烛一根也没歪。威海的海、第一次赶海、成山头的日出——回家时，行李箱里装着一瓶海。',
       en: 'Six candles, none crooked. The sea at Weihai, a first beachcombing and a sunrise at Chengshan Head — and a bottle of sea to take home.'
-    }
+    },
+    cover: '/assets/img/series/joye-k3sv.webp'
   }),
   volume({
     code: 'K3-WV', slug: 'joye-k3wv', stage: 'kindergarten', gradeZh: '大班', gradeEn: 'Kindergarten 3', kind: 'winter',
@@ -141,7 +149,8 @@ export const joyeVolumes = [
     summary: {
       zh: '散学时的计划单有六个空格：冻一串冰花、用初雪煮一壶茶、立春咬一口辣萝卜，把兔子灯送给走丢的小弟弟。',
       en: 'A holiday plan with six empty boxes: ice flowers frozen on a tree, tea brewed from the first snow and a bunny lantern given to a lost little boy.'
-    }
+    },
+    cover: '/assets/img/series/joye-k3wv.webp'
   }),
   volume({
     code: 'G1-S1', slug: 'joye-g1s1', stage: 'primary', gradeZh: '一年级', gradeEn: 'Grade 1', semester: 1,
@@ -160,7 +169,8 @@ export const joyeVolumes = [
     summary: {
       zh: '换座位换出一个新朋友许清和；妈妈辞了商场的工作回家；钢琴三级前，每天有二十分钟的琴声。',
       en: 'A new seat and a new friend, Xu Qinghe; Mom comes home to cook; twenty minutes of piano every day before the first exam.'
-    }
+    },
+    cover: '/assets/img/series/joye-g1s2.webp'
   }),
   volume({
     code: 'G2-S1', slug: 'joye-g2s1', stage: 'primary', gradeZh: '二年级', gradeEn: 'Grade 2', semester: 1,
@@ -169,7 +179,8 @@ export const joyeVolumes = [
     summary: {
       zh: '三楼的窗对着大樟树。从海边来的程野带来一瓶沙子；九九八十一、秋游、合唱比赛，第一次站在门口等人。',
       en: 'A third-floor window facing the camphor tree, Cheng Ye from the seaside with a bottle of sand, times tables and a first time waiting at the door for someone new.'
-    }
+    },
+    cover: '/assets/img/series/joye-g2s1.webp'
   }),
   volume({
     code: 'G2-S2', slug: 'joye-g2s2', stage: 'primary', gradeZh: '二年级', gradeEn: 'Grade 2', semester: 2,
@@ -178,7 +189,8 @@ export const joyeVolumes = [
     summary: {
       zh: '擦亮一个假期的窗台，种下植树节的小树，六一系上红领巾；接力棒掉了，捡起来，跑完再说。',
       en: 'A windowsill wiped clean, a sapling planted, a red scarf on Children’s Day — and a dropped baton picked up to finish the race.'
-    }
+    },
+    cover: '/assets/img/series/joye-g2s2.webp'
   }),
   volume({
     code: 'G3-S1', slug: 'joye-g3s1', stage: 'primary', gradeZh: '三年级', gradeEn: 'Grade 3', semester: 1,
@@ -187,7 +199,8 @@ export const joyeVolumes = [
     summary: {
       zh: '四楼的教室更高了。第一支钢笔写错了不能擦；英语课的第一句 Hello 练了很多遍；家里多了一个还不能说的秘密。',
       en: 'A higher classroom on the fourth floor, a first fountain pen that cannot erase, a first Hello practised many times — and a family secret not yet to be spoken.'
-    }
+    },
+    cover: '/assets/img/series/joye-g3s1.webp'
   }),
   volume({
     code: 'G3-S2', slug: 'joye-g3s2', stage: 'primary', gradeZh: '三年级', gradeEn: 'Grade 3', semester: 2,
@@ -196,7 +209,8 @@ export const joyeVolumes = [
     summary: {
       zh: '待产包放在门口，黑板右上角的数字每天减一。整个春天只做一件事：等六月一日，于清华来。',
       en: 'A hospital bag by the door and a number on the blackboard counting down. All spring is spent waiting — until June 1, when Yu Qinghua arrives.'
-    }
+    },
+    cover: '/assets/img/series/joye-g3s2.webp'
   }),
   volume({
     code: 'G4-S1', slug: 'joye-g4s1', stage: 'primary', gradeZh: '四年级', gradeEn: 'Grade 4', semester: 1,
@@ -205,7 +219,8 @@ export const joyeVolumes = [
     summary: {
       zh: '搬到对面的北楼，窗外还是那棵大樟树；弟弟学会翻身、会爬、长第一颗牙；错题本，从第一道抄起。',
       en: 'A new building across the yard, the same old camphor tree, a little brother who rolls over, crawls and teethes — and a first error notebook.'
-    }
+    },
+    cover: '/assets/img/series/joye-g4s1.webp'
   }),
   volume({
     code: 'G4-S2', slug: 'joye-g4s2', stage: 'primary', gradeZh: '四年级', gradeEn: 'Grade 4', semester: 2,
@@ -214,7 +229,8 @@ export const joyeVolumes = [
     summary: {
       zh: '二十粒蚕卵养了一个春天，破茧的蛾把卵生在纸上；樟树换了新叶，抓周桌上，多了一颗自家的茧。',
       en: 'Twenty silkworm eggs raised all spring, moths breaking out and laying new eggs; the tree changes leaves and a cocoon joins the first-birthday table.'
-    }
+    },
+    cover: '/assets/img/series/joye-g4s2.webp'
   }),
   volume({
     code: 'G5-S1', slug: 'joye-g5s1', stage: 'primary', gradeZh: '五年级', gradeEn: 'Grade 5', semester: 1,
@@ -223,7 +239,8 @@ export const joyeVolumes = [
     summary: {
       zh: '开学第一天，黑板正中写着“问题”。提问课、七颗流星、弟弟的三十九度二，攒成一本题为《问题》的作文集。',
       en: 'Two words on the blackboard on day one: Questions. A term of asking, seven meteors, a brother’s fever at 39.2 — gathered into a class book called Questions.'
-    }
+    },
+    cover: '/assets/img/series/joye-g5s1.webp'
   }),
   volume({
     code: 'G5-S2', slug: 'joye-g5s2', stage: 'primary', gradeZh: '五年级', gradeEn: 'Grade 5', semester: 2,
@@ -232,7 +249,8 @@ export const joyeVolumes = [
     summary: {
       zh: '问题银行开张、结息；春分和夏至各量一次影子；六月二十四日开瓶，期末考场第一次把整只手举高。',
       en: 'A question bank opens and pays interest, shadows measured at equinox and solstice, a bottle unsealed on June 24 — and one whole hand raised in the exam hall.'
-    }
+    },
+    cover: '/assets/img/series/joye-g5s2.webp'
   }),
   volume({
     code: 'G6-S1', slug: 'joye-g6s1', stage: 'primary', gradeZh: '六年级', gradeEn: 'Grade 6', semester: 1,
@@ -241,7 +259,8 @@ export const joyeVolumes = [
     summary: {
       zh: '教室搬到顶楼，第一次平视樟树的树顶。成长档案装了六年，《苔》唱了一遍，结业那天学会了“带走”。',
       en: 'A rooftop classroom finally level with the camphor canopy, a six-year archive, one song, and a final lesson on what can be carried away.'
-    }
+    },
+    cover: '/assets/img/series/joye-g6s1.webp'
   }),
   volume({
     code: 'G6-S2', slug: 'joye-g6s2', stage: 'primary', gradeZh: '六年级', gradeEn: 'Grade 6', semester: 2,
@@ -250,7 +269,8 @@ export const joyeVolumes = [
     summary: {
       zh: '种下毕业树，把三十一个字埋在坑底；七堂毕业课程；五月最后一天三比三；毕业典礼上，最后一句是“接着问”。',
       en: 'A graduation tree planted over thirty-one buried words, seven last lessons, a three-to-three balance — and a final word on graduation day: keep asking.'
-    }
+    },
+    cover: '/assets/img/series/joye-g6s2.webp'
   })
 ];
 
