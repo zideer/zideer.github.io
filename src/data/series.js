@@ -35,7 +35,7 @@ export const joyeVolumes = [
   volume({
     code: 'K1-S1', slug: 'joye-k1s1', stage: 'kindergarten', gradeZh: '小班', gradeEn: 'Kindergarten 1', semester: 1,
     age: { zh: '3–4 岁', en: 'Ages 3–4' },
-    title: { zh: '你好，幼儿园', en: 'Hello, Kindergarten' },
+    title: { zh: '三岁，去上幼儿园', en: 'Three, Off to Kindergarten' },
     summary: {
       zh: '从入园准备到初雪：名字、小书包、午睡、新朋友、颜料，还有窗台上的一颗小豆子。',
       en: 'From getting ready for school to the first snow: names, a little backpack, nap time, new friends and a bean on the windowsill.'
@@ -45,7 +45,7 @@ export const joyeVolumes = [
   volume({
     code: 'K1-S2', slug: 'joye-k1s2', stage: 'kindergarten', gradeZh: '小班', gradeEn: 'Kindergarten 1', semester: 2,
     age: { zh: '3–4 岁', en: 'Ages 3–4' },
-    title: { zh: '米老师的新学期', en: "Ms. Mi's New Semester" },
+    title: { zh: '米老师来了，春天甜甜的', en: 'Ms. Mi Arrives, Spring Is Sweet' },
     summary: {
       zh: '新来的米老师、会跳舞的马尾辫、春天的种子、雨天探险，还有第一次露营和星星。',
       en: 'A new teacher, spring seeds, rainy-day adventures, a first camping trip and the stars.'
@@ -65,7 +65,7 @@ export const joyeVolumes = [
   volume({
     code: 'K1-WV', slug: 'joye-k1wv', stage: 'kindergarten', gradeZh: '小班', gradeEn: 'Kindergarten 1', kind: 'winter',
     age: { zh: '3–4 岁', en: 'Ages 3–4' },
-    title: { zh: '兔子灯摇啊摇', en: 'The Bunny Lantern Sways' },
+    title: { zh: '过年啦，兔子灯摇啊摇', en: 'New Year, the Bunny Lantern Sways' },
     summary: {
       zh: '三岁半的寒假：除夕的饺子、初一的红包、第一场雪、热闹的庙会，还有元宵夜那盏摇摇晃晃的兔子灯。',
       en: 'A first winter break: New Year dumplings, red envelopes, the first snow, a temple fair and a swaying bunny lantern on Lantern Night.'
@@ -75,7 +75,7 @@ export const joyeVolumes = [
   volume({
     code: 'K2-S1', slug: 'joye-k2s1', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', semester: 1,
     age: { zh: '4–5 岁', en: 'Ages 4–5' },
-    title: { zh: '你好，中班', en: 'Hello, Kindergarten 2' },
+    title: { zh: '中班啦，柜子高一点点', en: 'A Higher Cabinet, a Bigger Me' },
     summary: {
       zh: '搬去二楼的新教室、家人的陪伴、轮滑、青花瓷、春节，还有远方的朋友。',
       en: 'A new classroom upstairs, family, roller skating, blue-and-white porcelain, Spring Festival and a friend far away.'
@@ -85,7 +85,7 @@ export const joyeVolumes = [
   volume({
     code: 'K2-S2', slug: 'joye-k2s2', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', semester: 2,
     age: { zh: '4–5 岁', en: 'Ages 4–5' },
-    title: { zh: '春天长一寸，我掉一颗牙', en: 'Spring Grows an Inch' },
+    title: { zh: '豆豆来了，我掉一颗牙', en: 'Doudou Arrives, I Lose a Tooth' },
     summary: {
       zh: '小狗豆豆来了，蛋宝宝要照顾；春分立鸡蛋、谷雨种豆子；运动会上爸爸跑最后一棒——四岁半，先掉一颗牙。',
       en: 'A puppy named Doudou, egg babies to care for, eggs balanced at the spring equinox — Dad runs the last relay leg, and a first tooth comes out.'
@@ -95,7 +95,7 @@ export const joyeVolumes = [
   volume({
     code: 'K2-SV', slug: 'joye-k2sv', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', kind: 'summer',
     age: { zh: '4–5 岁', en: 'Ages 4–5' },
-    title: { zh: '井里泡着西瓜', en: 'Watermelon in the Well' },
+    title: { zh: '井里，泡着西瓜', en: 'A Watermelon in the Well' },
     summary: {
       zh: '蝉一叫，暑假就来了。米老师的小本子只记三样：看见的、听见的、想问的；外婆家的井边，冰着一个西瓜。',
       en: 'Summer arrives with the cicadas. Three things go in the little notebook: what I saw, what I heard, what I wonder — and a watermelon cools by the well.'
@@ -105,7 +105,7 @@ export const joyeVolumes = [
   volume({
     code: 'K2-WV', slug: 'joye-k2wv', stage: 'kindergarten', gradeZh: '中班', gradeEn: 'Kindergarten 2', kind: 'winter',
     age: { zh: '4–5 岁', en: 'Ages 4–5' },
-    title: { zh: '小鱼灯游起来', en: 'The Little Fish Lantern' },
+    title: { zh: '小鱼灯，游啊游', en: 'The Little Fish Lantern Swims' },
     summary: {
       zh: '四岁半的寒假：妈妈柜台前的年、结着薄冰的湖、爷爷写的福字、灯会里的小鱼灯和一碗烫嘴的汤圆。',
       en: 'New Year at Mom’s shop counter, a thinly frozen lake, Grandpa’s fu character, a little fish lantern and a bowl of tangyuan too hot to rush.'
@@ -125,7 +125,7 @@ export const joyeVolumes = [
   volume({
     code: 'K3-S2', slug: 'joye-k3s2', stage: 'kindergarten', gradeZh: '大班', gradeEn: 'Kindergarten 3', semester: 2,
     age: { zh: '5–6 岁', en: 'Ages 5–6' },
-    title: { zh: '珍珠和奶茶，数到毕业那天', en: 'Counting Down to Graduation' },
+    title: { zh: '珍珠和奶茶，数到毕业', en: 'Pearl and Milktea Count to Graduation' },
     summary: {
       zh: '两只小兔子来了，叫珍珠和奶茶；门口的倒计时一天划一格，参观小学、学写名字、跑完幼儿园的最后一棒。',
       en: 'Two rabbits arrive, named Pearl and Milktea; a countdown loses one box a day, with a primary-school visit, name writing and one last relay.'
@@ -155,7 +155,7 @@ export const joyeVolumes = [
   volume({
     code: 'G1-S1', slug: 'joye-g1s1', stage: 'primary', gradeZh: '一年级', gradeEn: 'Grade 1', semester: 1,
     age: { zh: '6–8 岁', en: 'Ages 6–8' },
-    title: { zh: '你好，一年级', en: 'Hello, Grade 1' },
+    title: { zh: '窗台上，一颗小种子', en: 'A Little Seed on the Windowsill' },
     summary: {
       zh: '名字、同桌、朋友、运动会、一场雨，还有窗台上的一颗小种子。',
       en: 'Names, a desk mate, friends, sports day, a rainstorm and a little seed on the windowsill.'
@@ -165,7 +165,7 @@ export const joyeVolumes = [
   volume({
     code: 'G1-S2', slug: 'joye-g1s2', stage: 'primary', gradeZh: '一年级', gradeEn: 'Grade 1', semester: 2,
     age: { zh: '6–8 岁', en: 'Ages 6–8' },
-    title: { zh: '换到靠窗的第三排', en: 'A Seat by the Window' },
+    title: { zh: '靠窗的，第三排', en: 'The Third Row by the Window' },
     summary: {
       zh: '换座位换出一个新朋友许清和；妈妈辞了商场的工作回家；钢琴三级前，每天有二十分钟的琴声。',
       en: 'A new seat and a new friend, Xu Qinghe; Mom comes home to cook; twenty minutes of piano every day before the first exam.'
@@ -175,7 +175,7 @@ export const joyeVolumes = [
   volume({
     code: 'G2-S1', slug: 'joye-g2s1', stage: 'primary', gradeZh: '二年级', gradeEn: 'Grade 2', semester: 1,
     age: { zh: '7–9 岁', en: 'Ages 7–9' },
-    title: { zh: '教室搬到三楼', en: 'Up to the Third Floor' },
+    title: { zh: '三楼，等一个人进来', en: 'Third Floor, Waiting for Someone' },
     summary: {
       zh: '三楼的窗对着大樟树。从海边来的程野带来一瓶沙子；九九八十一、秋游、合唱比赛，第一次站在门口等人。',
       en: 'A third-floor window facing the camphor tree, Cheng Ye from the seaside with a bottle of sand, times tables and a first time waiting at the door for someone new.'
@@ -185,7 +185,7 @@ export const joyeVolumes = [
   volume({
     code: 'G2-S2', slug: 'joye-g2s2', stage: 'primary', gradeZh: '二年级', gradeEn: 'Grade 2', semester: 2,
     age: { zh: '7–9 岁', en: 'Ages 7–9' },
-    title: { zh: '掉下的接力棒，捡起来再跑', en: 'Pick Up the Baton' },
+    title: { zh: '接力棒掉了，捡起来再跑', en: 'The Baton Falls — Pick It Up and Run' },
     summary: {
       zh: '擦亮一个假期的窗台，种下植树节的小树，六一系上红领巾；接力棒掉了，捡起来，跑完再说。',
       en: 'A windowsill wiped clean, a sapling planted, a red scarf on Children’s Day — and a dropped baton picked up to finish the race.'
@@ -195,7 +195,7 @@ export const joyeVolumes = [
   volume({
     code: 'G3-S1', slug: 'joye-g3s1', stage: 'primary', gradeZh: '三年级', gradeEn: 'Grade 3', semester: 1,
     age: { zh: '8–10 岁', en: 'Ages 8–10' },
-    title: { zh: '一支不能擦的钢笔', en: 'A Pen That Cannot Erase' },
+    title: { zh: '钢笔写错了，不能擦', en: 'A Pen That Cannot Erase' },
     summary: {
       zh: '四楼的教室更高了。第一支钢笔写错了不能擦；英语课的第一句 Hello 练了很多遍；家里多了一个还不能说的秘密。',
       en: 'A higher classroom on the fourth floor, a first fountain pen that cannot erase, a first Hello practised many times — and a family secret not yet to be spoken.'
@@ -205,7 +205,7 @@ export const joyeVolumes = [
   volume({
     code: 'G3-S2', slug: 'joye-g3s2', stage: 'primary', gradeZh: '三年级', gradeEn: 'Grade 3', semester: 2,
     age: { zh: '8–10 岁', en: 'Ages 8–10' },
-    title: { zh: '等着当姐姐', en: 'Waiting to Be a Sister' },
+    title: { zh: '这个春天，等着当姐姐', en: 'This Spring, Waiting to Be a Sister' },
     summary: {
       zh: '待产包放在门口，黑板右上角的数字每天减一。整个春天只做一件事：等六月一日，于清华来。',
       en: 'A hospital bag by the door and a number on the blackboard counting down. All spring is spent waiting — until June 1, when Yu Qinghua arrives.'
@@ -225,7 +225,7 @@ export const joyeVolumes = [
   volume({
     code: 'G4-S2', slug: 'joye-g4s2', stage: 'primary', gradeZh: '四年级', gradeEn: 'Grade 4', semester: 2,
     age: { zh: '9–11 岁', en: 'Ages 9–11' },
-    title: { zh: '一盒蚕，一颗茧', en: 'A Box of Silkworms' },
+    title: { zh: '一盒蚕，一颗茧', en: 'A Box of Silkworms, a Cocoon' },
     summary: {
       zh: '二十粒蚕卵养了一个春天，破茧的蛾把卵生在纸上；樟树换了新叶，抓周桌上，多了一颗自家的茧。',
       en: 'Twenty silkworm eggs raised all spring, moths breaking out and laying new eggs; the tree changes leaves and a cocoon joins the first-birthday table.'
@@ -235,7 +235,7 @@ export const joyeVolumes = [
   volume({
     code: 'G5-S1', slug: 'joye-g5s1', stage: 'primary', gradeZh: '五年级', gradeEn: 'Grade 5', semester: 1,
     age: { zh: '10–12 岁', en: 'Ages 10–12' },
-    title: { zh: '黑板正中两个字：问题', en: 'Two Words on the Blackboard' },
+    title: { zh: '黑板正中，写着问题', en: 'Questions, Right on the Blackboard' },
     summary: {
       zh: '开学第一天，黑板正中写着“问题”。提问课、七颗流星、弟弟的三十九度二，攒成一本题为《问题》的作文集。',
       en: 'Two words on the blackboard on day one: Questions. A term of asking, seven meteors, a brother’s fever at 39.2 — gathered into a class book called Questions.'
@@ -245,7 +245,7 @@ export const joyeVolumes = [
   volume({
     code: 'G5-S2', slug: 'joye-g5s2', stage: 'primary', gradeZh: '五年级', gradeEn: 'Grade 5', semester: 2,
     age: { zh: '10–12 岁', en: 'Ages 10–12' },
-    title: { zh: '存一个问号，利息是另一个问号', en: 'Save a Question' },
+    title: { zh: '存一个问号，赚一个问号', en: 'Save a Question, Earn a Question' },
     summary: {
       zh: '问题银行开张、结息；春分和夏至各量一次影子；六月二十四日开瓶，期末考场第一次把整只手举高。',
       en: 'A question bank opens and pays interest, shadows measured at equinox and solstice, a bottle unsealed on June 24 — and one whole hand raised in the exam hall.'
@@ -255,7 +255,7 @@ export const joyeVolumes = [
   volume({
     code: 'G6-S1', slug: 'joye-g6s1', stage: 'primary', gradeZh: '六年级', gradeEn: 'Grade 6', semester: 1,
     age: { zh: '11–13 岁', en: 'Ages 11–13' },
-    title: { zh: '带得走的比留下的多', en: 'What You Can Carry Away' },
+    title: { zh: '最后一年，学会带走', en: 'The Last Year, Learning to Carry' },
     summary: {
       zh: '教室搬到顶楼，第一次平视樟树的树顶。成长档案装了六年，《苔》唱了一遍，结业那天学会了“带走”。',
       en: 'A rooftop classroom finally level with the camphor canopy, a six-year archive, one song, and a final lesson on what can be carried away.'
@@ -265,7 +265,7 @@ export const joyeVolumes = [
   volume({
     code: 'G6-S2', slug: 'joye-g6s2', stage: 'primary', gradeZh: '六年级', gradeEn: 'Grade 6', semester: 2,
     age: { zh: '11–13 岁', en: 'Ages 11–13' },
-    title: { zh: '小学只剩一百天', en: 'One Hundred Days Left' },
+    title: { zh: '小学，只剩一百天', en: 'One Hundred Days of Primary School' },
     summary: {
       zh: '种下毕业树，把三十一个字埋在坑底；七堂毕业课程；五月最后一天三比三；毕业典礼上，最后一句是“接着问”。',
       en: 'A graduation tree planted over thirty-one buried words, seven last lessons, a three-to-three balance — and a final word on graduation day: keep asking.'
