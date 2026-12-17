@@ -403,10 +403,10 @@ export const seriesCopy = {
   zh: {
     eyebrow: '更多故事 · MORE STORIES',
     title: '故事，还在慢慢长大',
-    intro: '除了知鹿的原创故事，还有两个长期连载的小小世界：于佳宜从幼儿园到六年级、连寒暑假一起的成长日记，以及 120 篇掌心童话。',
-    joyeMeta: '24 册成长日记',
+    intro: '除了知鹿的原创故事，还有两个长期连载的小小世界：佳宜时光——于佳宜从幼儿园到六年级、连寒暑假一起的成长日记，以及 120 篇掌心童话。',
+    joyeMeta: '24 册佳宜时光',
     palmMeta: '120 篇原创童话',
-    joyeCta: '进入成长日记',
+    joyeCta: '进入佳宜时光',
     palmCta: '去掌心童话'
   },
   en: {
@@ -455,10 +455,10 @@ export const dadLetter = {
 
 export const joyePage = {
   zh: {
-    metaTitle: '于佳宜的成长日记：从幼儿园到六年级的 24 册连载成长故事',
-    metaDesc: '于佳宜的成长日记是一套原创中文儿童成长故事连载：幼儿园小班到六年级，连同六个寒暑假册，共 24 册、734 篇，已全部上线。',
+    metaTitle: '佳宜时光：从幼儿园到六年级的 24 册连载成长故事',
+    metaDesc: '佳宜时光是一套原创中文儿童成长故事连载：幼儿园小班到六年级，连同六个寒暑假册，共 24 册、734 篇，已全部上线。',
     eyebrow: '连载故事 · SERIAL STORY',
-    title: '于佳宜的成长日记',
+    title: '佳宜时光',
     english: "Joye's Little Big World",
     lead: '一个普通女孩不普通的成长。从幼儿园小班到六年级，于佳宜用一篇篇小日记，记下名字、朋友、教室、四季，还有那些第一次。',
     note: '原创中文故事 · 亲子共读 · 全系列完结',
@@ -488,7 +488,7 @@ export const joyePage = {
     metaDesc: "Joye's Little Big World is an original Chinese children's diary series: 24 volumes and 734 stories from kindergarten to Grade 6, including six summer and winter holiday volumes — all online now.",
     eyebrow: 'SERIAL STORY',
     title: "Joye's Little Big World",
-    english: '于佳宜的成长日记',
+    english: '佳宜时光',
     lead: 'One ordinary girl’s extraordinary growing up. From nursery to Grade 6, Joye’s diary keeps the names, friends, classrooms, seasons and firsts.',
     note: 'Original Chinese stories · Family reading · Complete series',
     stats: [['24', 'volumes online'], ['24', 'readable now'], ['734', 'stories']],
