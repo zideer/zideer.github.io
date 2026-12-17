@@ -10,10 +10,10 @@ const heroAlt = {
 };
 
 function volumeCard(v, lang, c) {
-  const cover = v.available
+  const cover = v.cover
     ? `<img src="${esc(v.cover)}" width="1200" height="669" alt="${esc(v.title[lang])}" loading="lazy" decoding="async">`
     : `<span class="volume-mark" aria-hidden="true">${esc(v.code.replace('-', ' '))}</span>`;
-  const body = `<div class="volume-cover${v.available ? ' has-art' : ' is-soon'}">
+  const body = `<div class="volume-cover${v.cover ? ' has-art' : ''}${v.available ? '' : ' is-soon'}">
       ${cover}
       <span class="volume-code">${esc(v.code)}</span>
       <span class="volume-status ${v.available ? 'is-live' : 'is-soon'}">${v.available ? esc(c.available) : esc(c.soon)}</span>

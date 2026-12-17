@@ -27,7 +27,7 @@
 知鹿是一个轻量、可长期扩展的静态网站：
 
 - **双语**：中文在 `/`，英文在 `/en/`；导航栏可手动切换，并记住上次选择。
-- **内容**：7 个主题入口（5 个已上线、2 个标注“即将探索”）、5 篇完整科普文章、5 个原创故事、6 个“今日好奇”问题，“于佳宜的成长日记”与“掌心童话”两个长期连载系列（系列介绍页 `/joye.html`，18 册地址已全部预留），以及首页的 7 个 Wonder 探索馆入口（`spacewonder`、`sciencewonder`、`body-wonder`、`moneywonder`、`mechawonder`、`mathwonder`、`wonderpedia`）。
+- **内容**：7 个主题入口（5 个已上线、2 个标注“即将探索”）、5 篇完整科普文章、5 个原创故事、6 个“今日好奇”问题，“于佳宜的成长日记”与“掌心童话”两个长期连载系列（系列介绍页 `/joye.html`，成长日记 24 册全部上线），以及首页的 7 个 Wonder 探索馆入口（`spacewonder`、`sciencewonder`、`body-wonder`、`moneywonder`、`mechawonder`、`mathwonder`、`wonderpedia`）。
 - **交互**：每日好奇轮换、带解析的理解小测、阅读进度、移动端菜单、原生 `<details>` 折叠内容；滚动显现与视差、鼠标点击粒子，精细指针设备上使用魔法棒光标（均遵循 `prefers-reduced-motion`）。
 - **可访问性**：键盘操作、清晰焦点、`prefers-reduced-motion`、移动端正文不小于 16px、触控目标不小于 44×44px。
 - **部署**：零运行时依赖，由自动化工作流构建并发布到静态站点托管，最终访问地址为 `https://zideer.github.io/`（见第 5–9 节）。
