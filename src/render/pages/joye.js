@@ -36,6 +36,8 @@ export function renderJoye(lang) {
   const c = joyePage[lang];
   const kindergarten = joyeVolumes.filter((v) => v.stage === 'kindergarten');
   const primary = joyeVolumes.filter((v) => v.stage === 'primary');
+  const middle = joyeVolumes.filter((v) => v.stage === 'middle');
+  const high = joyeVolumes.filter((v) => v.stage === 'high');
   const stats = [
     [String(joyeVolumes.length), c.stats[0][1]],
     [String(joyePublished.length), c.stats[1][1]],
@@ -82,6 +84,14 @@ export function renderJoye(lang) {
       <h3 class="volume-stage-title">${esc(c.stagePrimary)}</h3>
       <div class="volume-grid">
         ${primary.map((v) => volumeCard(v, lang, c)).join('')}
+      </div>
+      <h3 class="volume-stage-title">${esc(c.stageMiddle)}</h3>
+      <div class="volume-grid">
+        ${middle.map((v) => volumeCard(v, lang, c)).join('')}
+      </div>
+      <h3 class="volume-stage-title">${esc(c.stageHigh)}</h3>
+      <div class="volume-grid">
+        ${high.map((v) => volumeCard(v, lang, c)).join('')}
       </div>
       <p class="section-note">${esc(c.footerNote)}</p>
     </div>
